@@ -1,14 +1,15 @@
 [Confluence doc on DLS](https://diamondlightsource.atlassian.net/wiki/spaces/DIAGTECHWEB/pages/851992/MBF+Documentation)
 
-## Github
+## Gitlab
 
 [Gitlab wiki version MD](https://gitlab.esrf.fr/diagnostics_public/mbf/mbf-docs/-/wikis/home)  
 [Gitlab wiki version XML](https://gitlab.esrf.fr/diagnostics_public/mbf/mbf-doc-xml/-/wikis/pages)
 
-## Gitlab
+## Github
 
 [Github wiki mbf-doc](https://github.com/abdomit/mbf-docs/wiki)  
-[Github wiki MBF GR](https://github.com/abdomit/MBF-docs-gr/wiki)
+[Github wiki MBF GR](https://github.com/abdomit/MBF-docs-gr/wiki)  
+[DLS wiki MBF-docs](https://github.com/DLS-Controls-Private-org/MBF-docs/wiki)
 
 ## Sandbox
 
