@@ -63,7 +63,7 @@ The area of a circle is $A = \pi r^2$.
 ### Block formula
 
 $$
-\textrm{exp} \left( 2 \pi i \frac{f_\text{T}}{N_{turn}} t \right)
+\text{exp} \left( 2 \pi i \frac{f_\text{T}}{N_{turn}} t \right)
 $$
 
 ## Blocks
