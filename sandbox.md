@@ -37,11 +37,10 @@ Regles:
 [[Bringing up MBF/Setting up EDM.md]]  
 [[Bringing-up-MBF/Setting-up-EDM]]
 
-[dum](dum)  
-[dummydir/dum](dummydir/dum)  
-[./dummydir/dum](./dummydir/dum)  
-[/home/dummydir/dum](/home/dummydir/dum)  
-[home/dummydir/dum](home/dummydir/dum)  
+[liens](liens)  
+[liens](liens.md)  
+[[liens]]  
+[[liens.md]]  
 
 Working on Gitlab:  
 [[Toto|home/Bringing up MBF]]  
@@ -67,12 +66,6 @@ $$
 E = mc^2
 $$
 
-Or like this (only Github):
-
-\[
-E = mc^2
-\]
-
 ## Blocks
 
 > [!note]
@@ -92,18 +85,6 @@ E = mc^2
 
 > [!warning] Danger de suppression de données
 > Cette action est irréversible. Sauvegardez avant de continuer !
-
->>> [!note] À prendre en compte
-Vous devez analyser les éléments suivants :
-
-1. L'impact sur la production.
-2. Le temps d'arrêt nécessaire.
-
-Pensez à prévenir votre équipe.
->>>
-
-> ℹ️ **INFO :** Voici une information importante.
-> ⚠️ **ATTENTION :** Prenez garde à cette configuration.
 
 ## HTML section
 
